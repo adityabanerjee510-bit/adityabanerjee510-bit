@@ -5,7 +5,7 @@
 
 
 
-<h4 align="left">I’m a passionate and fast-learning developer with a strong foundation in Backend and AI technologies. I enjoy building complete, real-world applications—from designing intuitive user interfaces to developing scalable backend systems.</h4>
+<h4 align="left">I’m a passionate and fast-learning developer with a strong foundation in Backend and Python and I Also enjoy learning AI technologies. I enjoy building complete, real-world applications—from designing intuitive user interfaces to developing scalable backend systems.</h4>
 
 ###
 
